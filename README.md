@@ -133,7 +133,7 @@ status: ready_to_build_
 
 <!-- RELEASES:START -->
 
-- **[desenrola](https://github.com/carlosgabriell/desenrola)** · `HTML`
+- **[desenrola](https://github.com/carlosgabriell/desenrola)** · `JavaScript`
   Projeto em desenvolvimento
   <sub>Último push: 04/12/2026</sub>
 
